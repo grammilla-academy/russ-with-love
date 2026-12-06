@@ -11,6 +11,12 @@ def portable_paths(page):
  before,body=page.split('</head>',1)
  body=re.sub(r'((?:href|src)=")'+re.escape(BASE),lambda m:m[1]+LOCAL,body)
  return before+'</head>'+body
+IMAGES=json.loads((ROOT/'content/resource-images.json').read_text(encoding='utf-8'))
+def resource(k,key,name,link):
+ d=DATA[k];im=IMAGES[key];src=BASE+'assets/resources/'+key
+ if key=='openrussian' and k=='de':link='https://de.openrussian.org/'
+ return f'''<article class="guide-resource" id="tool-{key}"><div class="guide-resource-heading"><h3>{name}</h3></div><p>{E(d['resources'][key][0])}</p><figure class="resource-visual"><a href="{src}-960.webp" aria-label="{E(d['image_view'])} · {name}"><img src="{src}-960.webp" srcset="{src}-480.webp 480w, {src}-960.webp 960w" sizes="(max-width:760px) calc(100vw - 36px), 780px" width="{im['width']}" height="{im['height']}" loading="lazy" decoding="async" alt="{E(d['image_alts'][key])}"></a><figcaption>{E(d['image_caption'])} <a href="{src}-960.webp">{E(d['image_view'])}</a></figcaption></figure><p><strong>{E(d['try'])}:</strong> {E(d['resources'][key][1])}</p><p class="guide-caution"><strong>{E(d['limit'])}:</strong> {E(d['resources'][key][2])}</p><a class="text-link" href="{link}">{E(d['visit'])} · {name}</a></article>'''
+
 def article(k):
  d=DATA[k];route=ROUTES[k];lang,_,locale=LANGS[k];url=BASE+article_path(k)
  topic_ids=['choose','compare','grammilla','resources','routine','questions']
@@ -20,7 +26,7 @@ def article(k):
   {'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Russ with Love','item':BASE+route},{'@type':'ListItem','position':2,'name':d['guides'],'item':url}]}
  ]}
  rows=''.join(f'<tr><th scope="row"><a href="{("#grammilla" if key=="grammilla" else "#tool-"+key)}">{name}</a></th><td>{E(d["jobs"][i])}</td><td>{E(d["access"][i])}</td></tr>' for i,(key,name,link) in enumerate(TOOLS))
- resources=''.join(f'<article class="guide-resource" id="tool-{key}"><div class="guide-resource-heading"><span class="guide-resource-icon" aria-hidden="true">{name[0]}</span><h3>{name}</h3></div><p>{E(d["resources"][key][0])}</p><p><strong>{E(d["try"])}:</strong> {E(d["resources"][key][1])}</p><p class="guide-caution"><strong>{E(d["limit"])}:</strong> {E(d["resources"][key][2])}</p><a class="text-link" href="{link if not(key=="openrussian" and k=="de") else "https://de.openrussian.org/"}">{E(d["visit"])} · {name}</a></article>' for key,name,link in TOOLS[1:])
+ resources=''.join(resource(k,key,name,link) for key,name,link in TOOLS[1:])
  page=head(k,guide=True)+f'''<main class="wrap" id="main"><div class="guide-breadcrumbs"><a href="{BASE+route}">Russ with Love</a><span aria-hidden="true">/</span><span>{E(d['guides'])}</span></div><div class="guide-hero"><div><p class="eyebrow">{E(d['eyebrow'])}</p><h1>{d['h1']}</h1><p class="guide-dek">{E(d['dek'])}</p><div class="guide-meta"><span>{E(d['byline'])}</span><time datetime="2026-12-06">{E(d['date'])}</time></div></div><figure class="guide-cover"><img src="{BASE}assets/liuba-540.webp" width="540" height="540" alt="{E(PAGES[k]['portraitAlt'])}" fetchpriority="high"></figure></div>
 <aside class="guide-intro"><h2>{E(d['short_title'])}</h2><p>{E(d['short'])}</p></aside><div class="guide-layout"><aside class="guide-toc" aria-label="{E(d['toc'])}"><strong>{E(d['toc'])}</strong><div>{''.join(f'<a href="#{anchor}">{E(label)}</a>' for anchor,label in zip(topic_ids,topic_labels))}</div></aside><div class="guide-body"><p class="guide-disclosure">{E(d['disclosure'])}</p>
 <section id="choose" aria-labelledby="choose-title"><h2 id="choose-title">{E(d['choose'])}</h2><p class="guide-lead">{E(d['route_intro'])}</p><div class="guide-routes">{''.join(f'<article class="guide-route"><h3>{E(title)}</h3><p>{E(text)}</p><a href="{link}">{E(label)}</a></article>' for (title,text),link,label in zip(d['routes'],['#grammilla','#grammilla','#resources'],['Grammilla','Grammilla',d['resources_title']]))}</div></section>

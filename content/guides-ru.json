@@ -148,5 +148,16 @@
   "home_card_text": "Практическая статья о приложениях, чтении, аудировании и словарях — с тремя маршрутами для разных учебных задач.",
   "read": "Читать статью",
   "app_cta": "Познакомиться с Grammilla",
-  "app_url": "https://gramillaapp.github.io/grammilla-support/ru/"
+  "app_url": "https://gramillaapp.github.io/grammilla-support/ru/",
+  "image_caption": "Изображение из презентации Любы. Оформление и язык интерфейса могут отличаться.",
+  "image_view": "Открыть изображение",
+  "image_alts": {
+    "lingua": "Lingua.com · Чтение с аудио",
+    "easy": "Easy Russian · Короткие видео о повседневной жизни",
+    "max": "Russian with Max · Более длительное аудирование примерно с A2",
+    "quizlet": "Quizlet · Повторение знакомых слов",
+    "tandem": "Tandem · Языковой обмен",
+    "openrussian": "OpenRussian · Формы слов и примеры",
+    "forvo": "Forvo · Записи произношения"
+  }
 }

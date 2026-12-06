@@ -1,0 +1,37 @@
+{
+  "lingua": {
+    "width": 960,
+    "height": 496,
+    "page": 3
+  },
+  "easy": {
+    "width": 960,
+    "height": 430,
+    "page": 5
+  },
+  "max": {
+    "width": 960,
+    "height": 451,
+    "page": 6
+  },
+  "quizlet": {
+    "width": 960,
+    "height": 960,
+    "page": 15
+  },
+  "tandem": {
+    "width": 960,
+    "height": 722,
+    "page": 16
+  },
+  "openrussian": {
+    "width": 960,
+    "height": 596,
+    "page": 28
+  },
+  "forvo": {
+    "width": 960,
+    "height": 488,
+    "page": 29
+  }
+}

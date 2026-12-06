@@ -136,3 +136,11 @@
 .guide-close .button:hover{background:#f8cfbc}
 .guide-page footer{font-size:1rem}
 @media(max-width:760px){.guide-hero h1{font-size:clamp(2rem,7.8vw,2.4rem)}.guide-cover{display:none}.guide-toc a{font-size:1rem}.guide-table{min-width:500px;font-size:1rem}.guide-shot{grid-template-columns:110px 1fr}.guide-dek{font-size:1.125rem}.guide-hero{padding-top:22px}}
+
+/* Resource visuals extracted from the supplied presentation, never cropped in the article. */
+.resource-visual{margin:24px 0 28px}
+.resource-visual>a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.resource-visual img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;background:#fff}
+.resource-visual figcaption{font-size:1rem;line-height:1.55;color:var(--muted);margin-top:12px}
+.resource-visual figcaption a{white-space:normal}
+@media(max-width:760px){.resource-visual{margin:20px 0 24px}.resource-visual img{max-height:360px}}

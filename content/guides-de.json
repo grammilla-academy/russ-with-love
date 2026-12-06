@@ -148,5 +148,16 @@
   "home_card_text": "Ein praktischer Ratgeber zu Apps, Lesen, Hören und Wörterbüchern mit drei Lernwegen für unterschiedliche Bedürfnisse.",
   "read": "Ratgeber lesen",
   "app_cta": "Grammilla entdecken",
-  "app_url": "https://gramillaapp.github.io/grammilla-support/de/"
+  "app_url": "https://gramillaapp.github.io/grammilla-support/de/",
+  "image_caption": "Abbildung aus Liubas Präsentation. Darstellung und Sprache der Oberfläche können abweichen.",
+  "image_view": "Bild öffnen",
+  "image_alts": {
+    "lingua": "Lingua.com · Lesen mit Audio",
+    "easy": "Easy Russian · Kurze Alltagsvideos",
+    "max": "Russian with Max · Längeres Hören ab etwa A2",
+    "quizlet": "Quizlet · Bekannte Wörter wiederholen",
+    "tandem": "Tandem · Sprachaustausch",
+    "openrussian": "OpenRussian · Wortformen und Beispiele",
+    "forvo": "Forvo · Aufgenommene Aussprache"
+  }
 }

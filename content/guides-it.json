@@ -148,5 +148,16 @@
   "home_card_text": "Una guida pratica ad app, letture, ascolto e dizionari, con tre percorsi per esigenze diverse.",
   "read": "Leggi la guida",
   "app_cta": "Scopri Grammilla",
-  "app_url": "https://gramillaapp.github.io/grammilla-support/it/"
+  "app_url": "https://gramillaapp.github.io/grammilla-support/it/",
+  "image_caption": "Immagine dalla presentazione di Liuba. Aspetto e lingua dell’interfaccia possono variare.",
+  "image_view": "Apri l’immagine",
+  "image_alts": {
+    "lingua": "Lingua.com · Lettura con audio",
+    "easy": "Easy Russian · Brevi video di vita quotidiana",
+    "max": "Russian with Max · Ascolto più lungo, da circa A2",
+    "quizlet": "Quizlet · Ripasso di parole già studiate",
+    "tandem": "Tandem · Scambio linguistico",
+    "openrussian": "OpenRussian · Forme ed esempi delle parole",
+    "forvo": "Forvo · Pronuncia registrata"
+  }
 }

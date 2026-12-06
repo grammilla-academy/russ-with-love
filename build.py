@@ -99,5 +99,6 @@ if __name__ == '__main__':
     urls = [BASE + r + p for r in ROUTES.values() for p in ['', 'privacy.html']] + [BASE + r for r in GUIDE_ROUTES.values()]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{u}</loc><lastmod>2026-12-06</lastmod></url>\n' for u in urls)+'</urlset>\n'
     (ROOT/'sitemap.xml').write_text(sitemap,encoding='utf-8')
+    (ROOT/'sitemap.txt').write_text('\n'.join(urls)+'\n',encoding='utf-8')
     (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /russ-with-love/\nSitemap: '+BASE+'sitemap.xml\n',encoding='utf-8')
     print('Built seven home pages, privacy notices and resource guides; English remains the default.')

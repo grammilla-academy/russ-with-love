@@ -78,6 +78,7 @@ for path,s in soups.items():
 
 urls=[el.find('{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text for el in ET.parse(ROOT/'sitemap.xml').getroot()]
 assert len(urls)==21 and len(set(urls))==21
+assert (ROOT/'sitemap.txt').read_text(encoding='utf-8').splitlines()==urls
 assert set(urls)=={s.select_one('link[rel=canonical]')['href'] for s in soups.values()}
 assert build.ROUTES['en']==''
 for k in ['fr','es','de','pt']:

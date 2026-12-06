@@ -1,0 +1,152 @@
+{
+  "title": "Comment apprendre le russe : 8 ressources utiles | Russ with Love",
+  "description": "Choisissez vos ressources pour apprendre le russe : grammaire, lecture, podcasts et dictionnaires. Des parcours concrets pour pratiquer avec Grammilla.",
+  "eyebrow": "Un guide pratique pour apprendre le russe",
+  "h1": "Comment apprendre le russe.<br><em>Choisissez vos outils.</em>",
+  "dek": "Une ressource est utile lorsqu’elle répond à un besoin précis. Voici comment associer grammaire, écoute, lecture et conversation sans accumuler trop d’outils.",
+  "guides": "Ressources",
+  "home": "Cours de russe",
+  "language": "Langue de l’article",
+  "skip": "Aller au guide",
+  "byline": "Liuba · Russ with Love",
+  "date": "6 décembre 2026",
+  "disclosure": "Ce guide s’appuie sur les supports pédagogiques fournis par Liuba, professeure de russe et coautrice de Grammilla. Ce lien explique la recommandation de l’application. Les autres ressources développent des compétences complémentaires ; les activités proposées sont des idées pour les intégrer à votre apprentissage.",
+  "toc": "Dans ce guide",
+  "choose": "Partez de votre besoin",
+  "route_intro": "Choisissez un parcours. Ajoutez une ressource lorsque vous savez ce qui manque à votre pratique.",
+  "routes": [
+    [
+      "Je pars de zéro",
+      "Commencez par le cyrillique, la prononciation enregistrée et quelques mots utiles dans Grammilla. Quand vous savez lire de courtes phrases, ajoutez un texte A1 avec audio."
+    ],
+    [
+      "Je connais les règles, mais je me trompe souvent",
+      "Choisissez un point de grammaire, étudiez ses exemples et entraînez-vous. Retrouvez la même structure dans un texte court, puis créez votre propre phrase."
+    ],
+    [
+      "Je veux comprendre le russe parlé",
+      "Choisissez une courte vidéo ou un podcast à votre portée. Écoutez pour comprendre le sens, vérifiez les expressions utiles et réécoutez. Max convient plutôt à partir d’environ A2."
+    ]
+  ],
+  "short_title": "Quelques outils suffisent si chacun a un rôle clair.",
+  "short": "Commencez avec une ressource pour la pratique structurée, une source de russe compréhensible et un dictionnaire à consulter au besoin. Inutile d’utiliser toute cette liste.",
+  "compare": "Choisissez selon la compétence à travailler",
+  "columns": [
+    "Ressource",
+    "À quoi elle sert",
+    "Accès"
+  ],
+  "jobs": [
+    "Grammaire et vocabulaire",
+    "Lecture avec audio",
+    "Courtes vidéos du quotidien",
+    "Écoute plus longue, dès environ A2",
+    "Révision des mots déjà étudiés",
+    "Échange linguistique",
+    "Formes des mots et exemples",
+    "Prononciation enregistrée"
+  ],
+  "access": [
+    "iOS / Android",
+    "Contenu gratuit et options payantes",
+    "Vidéos publiques et abonnement",
+    "Écoute gratuite et abonnement",
+    "Compte gratuit et options payantes",
+    "Compte gratuit et Pro",
+    "Dictionnaire public et Pro",
+    "Recherche publique ; fonctions avec compte"
+  ],
+  "grammilla_title": "Comprenez une règle. Puis utilisez-la.",
+  "grammilla_text": "Grammilla réunit explications, exemples russes, enregistrements et exercices dans un parcours structuré. Commencez par l’alphabet ou revenez sur les cas, les verbes et le vocabulaire. L’appli peut couvrir la grammaire et son entraînement ; gardez aussi une place pour l’écoute et les vraies conversations.",
+  "languages_title": "Des explications dans votre langue",
+  "languages_note": "Aux explications en anglais, italien et russe s’ajoutent des traductions assistées par l’IA en français, allemand, espagnol et portugais brésilien (bêta). Consultez le site de Grammilla pour connaître la couverture linguistique et la disponibilité actuelles.",
+  "demo_title": "Essayez un petit pas",
+  "demo_rule": "Dans une phrase simple de présentation au présent comme «Это дом.» (C’est une maison), le russe n’emploie pas de mot distinct pour « est ». Associez la phrase russe à son sens.",
+  "demo_question": "Comment diriez-vous « C’est un parc » ?",
+  "demo_answer": "Это парк. (C’est un parc.) Vous pouvez utiliser «Это…» pour présenter une autre chose connue. C’est un exemple court, pas une explication complète de la phrase russe.",
+  "reveal": "Voir la réponse et l’explication",
+  "download": "Continuez à apprendre avec Grammilla",
+  "caption": "Un véritable exercice Grammilla. Les captures peuvent montrer une autre langue d’interface ou une autre version de l’appli.",
+  "resources_title": "Sept ressources pour compléter vos leçons",
+  "resources_intro": "Choisissez un outil pour une tâche, puis travaillez activement sur un petit extrait. Les activités proposées sont des pistes de travail, pas des promesses de résultat.",
+  "resources": {
+    "lingua": [
+      "Des lectures russes courtes, classées par niveau, avec audio et questions de compréhension. Une étape utile une fois le cyrillique acquis.",
+      "Choisissez un court texte A1, répondez aux questions et écoutez en suivant le texte.",
+      "Il existe des textes gratuits et du contenu Premium. Tous les textes ne sont pas traduits dans votre langue."
+    ],
+    "easy": [
+      "Des interviews du quotidien et la série Super Easy Russian pour se rapprocher de la langue naturelle.",
+      "Travaillez un extrait court. Vérifiez les sous-titres disponibles et gardez deux ou trois expressions à réutiliser.",
+      "La difficulté varie. Les vidéos publiques et les supports pour abonnés ne répondent pas aux mêmes besoins ; toutes les vidéos ne conviennent pas aux débutants."
+    ],
+    "max": [
+      "Russian with Max propose un russe compréhensible sur la vie et la culture, pour un niveau situé approximativement entre A2 et B2+.",
+      "Choisissez un sujet familier et écoutez deux fois un court passage. Repérez ce qui devient plus clair.",
+      "Le podcast s’écoute gratuitement. Les transcriptions et exercices supplémentaires font partie de l’abonnement ; ce n’est pas une première leçon pour débuter de zéro."
+    ],
+    "quizlet": [
+      "Les cartes de révision aident à retrouver les mots d’une leçon déjà étudiée.",
+      "Créez une petite liste de mots utiles avec un exemple court pour chacun, plutôt que des traductions isolées.",
+      "La qualité des listes publiques varie. Un compte gratuit ne rend pas tous les modes illimités : vérifiez les conditions actuelles."
+    ],
+    "tandem": [
+      "L’échange linguistique permet d’utiliser le russe connu avec une autre personne, par messages et, dans l’appli mobile, par appels.",
+      "Préparez une brève présentation et convenez d’un sujet accessible avec votre partenaire.",
+      "Il s’agit d’un échange, pas d’un cours garanti avec un professeur. Trouver un partenaire adapté prend du temps ; une formule Pro existe aussi."
+    ],
+    "openrussian": [
+      "Un dictionnaire pour apprenants, avec accents toniques, formes et exemples. Utile lorsqu’un mot connu apparaît sous une forme inhabituelle.",
+      "Cherchez un mot rencontré en lecture. Comparez son accent, sa forme et son exemple avec votre phrase.",
+      "Les versions russe-anglais et russe-allemand sont disponibles. Ne supposez pas que les explications existent dans la langue de cet article."
+    ],
+    "forvo": [
+      "Les enregistrements proposés par des locuteurs natifs permettent de vérifier la prononciation de mots et de phrases russes.",
+      "Écoutez plusieurs enregistrements lorsqu’ils existent, puis répétez le mot dans une courte phrase.",
+      "La qualité et la prononciation peuvent varier. C’est une référence à associer à un apprentissage structuré, pas un cours complet."
+    ]
+  },
+  "try": "À essayer",
+  "limit": "À garder en tête",
+  "visit": "Consulter la ressource",
+  "routine_title": "Transformez la liste en 15 minutes de pratique",
+  "routine": [
+    [
+      "6 minutes · une règle",
+      "Lisez une courte explication dans Grammilla et travaillez ses exemples. Limitez-vous à un point précis."
+    ],
+    [
+      "5 minutes · du russe en contexte",
+      "Lisez quelques lignes ou écoutez un court passage dont vous comprenez déjà l’essentiel."
+    ],
+    [
+      "4 minutes · retrouver et utiliser",
+      "Fermez l’explication. Rappelez-vous quelques mots et créez une ou deux phrases avec la structure étudiée."
+    ]
+  ],
+  "faq_title": "Quelques questions avant de commencer",
+  "faq": [
+    [
+      "Peut-on apprendre le russe uniquement avec des applis ?",
+      "Les applis facilitent la pratique régulière. Ajoutez de l’écoute, de la lecture et des occasions de communiquer ; un professeur peut vous aider avec ses retours et le choix des points à travailler."
+    ],
+    [
+      "Faut-il toutes ces ressources ?",
+      "Non. Commencez par une petite combinaison et gardez une ressource seulement si vous comprenez son apport."
+    ],
+    [
+      "Toutes les ressources sont-elles gratuites ?",
+      "Non. Plusieurs proposent du contenu gratuit et des options payantes. Consultez les conditions sur les sites officiels ; ce guide ne promet pas un cours entièrement gratuit."
+    ]
+  ],
+  "next_title": "Donnez un point de départ clair à votre prochaine séance.",
+  "next_text": "Choisissez un sujet dans Grammilla, suivez une courte leçon et entraînez-vous sur ce que vous avez compris. Utilisez ensuite une ressource complémentaire pour retrouver ce russe dans un autre contexte.",
+  "sources_note": "Informations sur les ressources vérifiées sur leurs pages officielles le 6 décembre 2026. Les fonctionnalités et les conditions d’accès peuvent changer. Les activités s’inspirent de la présentation de Liuba sur les outils pour apprendre le russe.",
+  "privacy": "Confidentialité",
+  "teacher_note": "Apprendre avec Liuba · Cours en anglais et en italien",
+  "home_card_title": "Comment choisir vos ressources pour apprendre le russe",
+  "home_card_text": "Un guide pratique des applis, lectures, écoutes et dictionnaires, avec trois parcours adaptés à différents besoins.",
+  "read": "Lire le guide",
+  "app_cta": "Découvrir Grammilla",
+  "app_url": "https://gramillaapp.github.io/grammilla-support/fr/"
+}

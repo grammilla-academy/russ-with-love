@@ -144,3 +144,12 @@
 .resource-visual figcaption{font-size:1rem;line-height:1.55;color:var(--muted);margin-top:12px}
 .resource-visual figcaption a{white-space:normal}
 @media(max-width:760px){.resource-visual{margin:20px 0 24px}.resource-visual img{max-height:360px}}
+
+/* Original project artwork gives Grammilla a distinct, visible introduction. */
+.grammilla-brand-art{margin:26px 0 30px}
+.grammilla-brand-art>a{display:block;position:relative;overflow:hidden;border-radius:16px;background:#082c2e}
+.grammilla-brand-art img{display:block;width:100%;height:auto}
+.grammilla-art-wordmark{position:absolute;left:28px;top:24px;color:#ffe4a0;font:italic clamp(2rem,4vw,3rem)/1.1 var(--serif);text-shadow:0 2px 12px #001c20}
+.grammilla-brand-art figcaption{font-size:1rem;margin-top:12px}
+.grammilla-brand-art figcaption a{color:var(--rust);font-weight:600}
+@media(max-width:760px){.grammilla-brand-art img{height:210px;object-fit:cover;object-position:65% center}.grammilla-art-wordmark{top:18px;left:18px;font-size:2rem}}

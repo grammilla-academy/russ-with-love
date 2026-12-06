@@ -160,5 +160,19 @@
     "openrussian": "OpenRussian · Wortformen und Beispiele",
     "forvo": "Forvo · Aufgenommene Aussprache"
   },
-  "grammilla_art_alt": "Grammillas blauer gelehrter Kater liest unter einer Eiche in Lukomorye ein leuchtendes Buch."
+  "grammilla_art_alt": "Grammillas blauer gelehrter Kater liest unter einer Eiche in Lukomorye ein leuchtendes Buch.",
+  "app_gallery": [
+    {
+      "file": "grammilla-test-de.jpg",
+      "width": 576,
+      "height": 1280
+    },
+    {
+      "file": "grammilla-lesson-de.jpg",
+      "width": 576,
+      "height": 1280
+    }
+  ],
+  "gallery_title": "Ein Blick in Grammilla",
+  "gallery_caption": "Grammilla-Screenshots: ein bebilderter Test und eine Lektion Schritt für Schritt."
 }

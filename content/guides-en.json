@@ -160,5 +160,19 @@
     "openrussian": "OpenRussian · Word forms & examples",
     "forvo": "Forvo · Recorded pronunciation"
   },
-  "grammilla_art_alt": "Grammilla’s blue learned cat reading a glowing book beneath an oak in Lukomorye."
+  "grammilla_art_alt": "Grammilla’s blue learned cat reading a glowing book beneath an oak in Lukomorye.",
+  "app_gallery": [
+    {
+      "file": "grammilla-test-en.jpg",
+      "width": 576,
+      "height": 1280
+    },
+    {
+      "file": "grammilla-lesson-en.jpg",
+      "width": 576,
+      "height": 1280
+    }
+  ],
+  "gallery_title": "A look inside Grammilla",
+  "gallery_caption": "Grammilla screenshots: an illustrated test and a step-by-step lesson."
 }

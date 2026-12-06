@@ -160,5 +160,19 @@
     "openrussian": "OpenRussian · Forme ed esempi delle parole",
     "forvo": "Forvo · Pronuncia registrata"
   },
-  "grammilla_art_alt": "Il gatto sapiente blu di Grammilla legge un libro luminoso sotto una quercia a Lukomorje."
+  "grammilla_art_alt": "Il gatto sapiente blu di Grammilla legge un libro luminoso sotto una quercia a Lukomorje.",
+  "app_gallery": [
+    {
+      "file": "grammilla-test-it.jpg",
+      "width": 576,
+      "height": 1280
+    },
+    {
+      "file": "grammilla-lesson-it.jpg",
+      "width": 576,
+      "height": 1280
+    }
+  ],
+  "gallery_title": "Dentro Grammilla",
+  "gallery_caption": "Schermate di Grammilla: un test illustrato e una lezione passo dopo passo."
 }

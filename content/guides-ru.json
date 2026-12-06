@@ -160,5 +160,19 @@
     "openrussian": "OpenRussian · Формы слов и примеры",
     "forvo": "Forvo · Записи произношения"
   },
-  "grammilla_art_alt": "Синий учёный кот Grammilla читает светящуюся книгу под дубом в Лукоморье."
+  "grammilla_art_alt": "Синий учёный кот Grammilla читает светящуюся книгу под дубом в Лукоморье.",
+  "app_gallery": [
+    {
+      "file": "grammilla-test-ru.jpg",
+      "width": 576,
+      "height": 1280
+    },
+    {
+      "file": "grammilla-lesson-ru.jpg",
+      "width": 576,
+      "height": 1280
+    }
+  ],
+  "gallery_title": "Как выглядит Grammilla",
+  "gallery_caption": "Скриншоты Grammilla на английском: тест с иллюстрацией и пошаговый урок."
 }

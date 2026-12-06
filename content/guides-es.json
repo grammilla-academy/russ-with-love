@@ -160,5 +160,19 @@
     "openrussian": "OpenRussian · Formas de palabras y ejemplos",
     "forvo": "Forvo · Pronunciación grabada"
   },
-  "grammilla_art_alt": "El gato sabio azul de Grammilla lee un libro luminoso bajo un roble en Lukomorie."
+  "grammilla_art_alt": "El gato sabio azul de Grammilla lee un libro luminoso bajo un roble en Lukomorie.",
+  "app_gallery": [
+    {
+      "file": "grammilla-test-es.jpg",
+      "width": 576,
+      "height": 1280
+    },
+    {
+      "file": "grammilla-lesson-es.jpg",
+      "width": 576,
+      "height": 1280
+    }
+  ],
+  "gallery_title": "Dentro de Grammilla",
+  "gallery_caption": "Capturas de Grammilla: una prueba ilustrada y una lección paso a paso."
 }

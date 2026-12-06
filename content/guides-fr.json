@@ -160,5 +160,19 @@
     "openrussian": "OpenRussian · Formes des mots et exemples",
     "forvo": "Forvo · Prononciation enregistrée"
   },
-  "grammilla_art_alt": "Le chat savant bleu de Grammilla lit un livre lumineux sous un chêne à Loukomorié."
+  "grammilla_art_alt": "Le chat savant bleu de Grammilla lit un livre lumineux sous un chêne à Loukomorié.",
+  "app_gallery": [
+    {
+      "file": "grammilla-test-fr.jpg",
+      "width": 576,
+      "height": 1280
+    },
+    {
+      "file": "grammilla-lesson-fr.jpg",
+      "width": 576,
+      "height": 1280
+    }
+  ],
+  "gallery_title": "Dans Grammilla",
+  "gallery_caption": "Captures de Grammilla : un test illustré et une leçon pas à pas."
 }

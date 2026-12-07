@@ -46,10 +46,13 @@ for family in families:
                     assert item['mainEntityOfPage']==s.select_one('link[rel=canonical]')['href']
         if family is families[0]:
             for value in ['€225','€270','€298','€140','€155','€30','€33','€160','€176','€370','€400','Europe/Rome','Azra','Carolina','Corinne','04015341201']:
-                assert value in text or (value.startswith('€') and value[1:]+' €' in text),(lang,value)
-            for group in ['hero','about','approach','individual','group','call','app']:
-                for paragraph in build.DATA[lang][group]:
-                    assert build.e(paragraph) in text,(lang,group)
+                assert value in text or (value.startswith('€') and (value[1:]+' €' in text or value[1:]+'\u00a0€' in text)),(lang,value)
+            # Compact home (2026-12-07): the page shows the essentials only; check that copy.
+            d=build.DATA[lang]
+            shown=[d['hero'][0],*d['about'],d['approach'][0],d['call'][0],d['call'][1],d['call'][2],d['call'][4],d['app'][0],d['groupPrice'],d['pairText'],d['practical'][3][1],d['timezone']]
+            for paragraph in shown:
+                assert build.e(paragraph) in text,(lang,paragraph[:40])
+            assert s.select_one('#lessons .free-call') and len(s.select('#lessons .plan'))==5,(lang,'prices')
         if family is families[2]:
             assert len(s.select('.guide-resource'))==7
             assert len(s.select('.guide-table tbody tr'))==8

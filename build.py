@@ -91,7 +91,7 @@ def lessons_section(lang, d, x, mail):
     group_price = d['groupPrice']
     group_hour = f'{money(lang, GROUP_PRICE / GROUP_HOURS)} {e(x["per_hour"])}'
     return f'''<section class="lessons" id="lessons" aria-labelledby="lessons-title"><div class="wrap">
-<h2 id="lessons-title">{e(d['formatsTitle'])}</h2>
+<h2 id="lessons-title">{e(d['formatsTitle'])}</h2><p class="lessons-intro">{e(x['lessons_intro'])}</p>
 <a class="free-call" href="#request"><span class="free-text"><strong>{e(x['free_call'])}</strong><span>{e(x['free_meta'])}</span></span><span class="free-price">{e(x['free_price'])}</span><span class="free-go">{e(d['cta'])}</span></a>
 <div class="formats">
 <article class="format" id="individual"><h3>{e(d['individualLabel'])}</h3><p class="format-meta">{e(d['individualMeta'])}</p><ul class="plans">{ind}</ul><p class="format-note">{e(d['individualTimes'])}</p></article>

@@ -130,6 +130,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,252,250,.94);backdro
 .audience strong{font-size:1rem}
 .audience span{font-size:.93rem;color:var(--muted)}
 
+.lessons-intro{max-width:720px;margin:-.2em 0 1.4em;color:var(--muted)}
+
 /* Reviews — a horizontal strip; each card shows the start with highlights and expands on demand */
 .reviews{padding:72px 0}
 .reviews-head{display:flex;justify-content:space-between;align-items:end;gap:20px}

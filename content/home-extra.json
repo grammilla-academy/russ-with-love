@@ -39,7 +39,8 @@
     "privacy_form": [
       "Request form and email",
       "The request form sends your name, email address, level, message and, if you add it, your phone number to a script in the Russ with Love Google account (Google LLC provides this service). The script saves the request in a private Google spreadsheet and forwards it to grammilla.academy@gmail.com. This information, and any email you send directly, is used only to reply to you and arrange lessons, and is kept only as long as needed for that. The form uses no cookies or tracking. External social media and Grammilla links take you to separate services with their own privacy practices."
-    ]
+    ],
+    "lessons_intro": "Private online lessons with a native Russian tutor, lessons for two and small-group courses. All prices in euros."
   },
   "it": {
     "free_call": "Chiamata conoscitiva gratuita",
@@ -81,7 +82,8 @@
     "privacy_form": [
       "Modulo di richiesta ed email",
       "Il modulo di richiesta invia nome, indirizzo email, livello, messaggio e, se lo indichi, il numero di telefono a uno script nell’account Google di Russ with Love (servizio fornito da Google LLC). Lo script salva la richiesta in un foglio Google privato e la inoltra a grammilla.academy@gmail.com. Questi dati, e le email che invii direttamente, servono solo per risponderti e organizzare le lezioni e sono conservati solo per il tempo necessario. Il modulo non usa cookie né tracciamento. I link ai social e a Grammilla portano a servizi separati con proprie regole sulla privacy."
-    ]
+    ],
+    "lessons_intro": "Lezioni private online con un’insegnante madrelingua russa, lezioni in coppia e corsi di russo in mini-gruppo. Prezzi in euro."
   },
   "ru": {
     "free_call": "Бесплатный вводный звонок",
@@ -123,7 +125,8 @@
     "privacy_form": [
       "Форма заявки и email",
       "Форма заявки передаёт ваше имя, email, уровень, сообщение и, если вы его укажете, номер телефона скрипту в Google-аккаунте Russ with Love (сервис предоставляет Google LLC). Скрипт сохраняет заявку в закрытой Google-таблице и пересылает её на grammilla.academy@gmail.com. Эти данные, а также письма, которые вы отправляете напрямую, используются только для ответа вам и организации занятий и хранятся только столько, сколько для этого нужно. Форма не использует cookie и отслеживание. Ссылки на соцсети и Grammilla ведут на отдельные сервисы со своими правилами конфиденциальности."
-    ]
+    ],
+    "lessons_intro": "Индивидуальные онлайн-уроки с репетитором — носителем языка, занятия вдвоём и курсы русского в мини-группах. Цены в евро."
   },
   "fr": {
     "free_call": "Premier appel gratuit",
@@ -165,7 +168,8 @@
     "privacy_form": [
       "Formulaire de demande et e-mail",
       "Le formulaire de demande envoie votre nom, votre adresse e-mail, votre niveau, votre message et, si vous l’indiquez, votre numéro de téléphone à un script du compte Google de Russ with Love (service fourni par Google LLC). Le script enregistre la demande dans une feuille de calcul Google privée et la transmet à grammilla.academy@gmail.com. Ces données, ainsi que les e-mails que vous envoyez directement, servent uniquement à vous répondre et à organiser les cours, et ne sont conservées que le temps nécessaire. Le formulaire n’utilise ni cookies ni suivi. Les liens vers les réseaux sociaux et Grammilla mènent à des services distincts, avec leurs propres règles de confidentialité."
-    ]
+    ],
+    "lessons_intro": "Cours particuliers de russe en ligne avec une professeure native, cours à deux et cours en petits groupes. Prix en euros."
   },
   "es": {
     "free_call": "Llamada de presentación gratuita",
@@ -207,7 +211,8 @@
     "privacy_form": [
       "Formulario de solicitud y email",
       "El formulario de solicitud envía tu nombre, email, nivel, mensaje y, si lo indicas, tu teléfono a un script en la cuenta de Google de Russ with Love (servicio prestado por Google LLC). El script guarda la solicitud en una hoja de cálculo privada de Google y la reenvía a grammilla.academy@gmail.com. Estos datos, y los emails que envíes directamente, se usan solo para responderte y organizar las clases, y se conservan solo el tiempo necesario. El formulario no usa cookies ni seguimiento. Los enlaces a redes sociales y a Grammilla llevan a servicios independientes con sus propias políticas de privacidad."
-    ]
+    ],
+    "lessons_intro": "Clases particulares de ruso online con una profesora nativa, clases para dos y cursos en grupos reducidos. Precios en euros."
   },
   "de": {
     "free_call": "Kostenloses Kennenlerngespräch",
@@ -249,7 +254,8 @@
     "privacy_form": [
       "Anfrageformular und E-Mail",
       "Das Anfrageformular sendet Ihren Namen, Ihre E-Mail-Adresse, Ihr Niveau, Ihre Nachricht und, falls angegeben, Ihre Telefonnummer an ein Skript im Google-Konto von Russ with Love (Dienst von Google LLC). Das Skript speichert die Anfrage in einer privaten Google-Tabelle und leitet sie an grammilla.academy@gmail.com weiter. Diese Daten und E-Mails, die Sie direkt senden, werden nur verwendet, um Ihnen zu antworten und Unterricht zu vereinbaren, und nur so lange aufbewahrt, wie dafür nötig. Das Formular verwendet keine Cookies und kein Tracking. Links zu sozialen Netzwerken und zu Grammilla führen zu eigenständigen Diensten mit eigenen Datenschutzregeln."
-    ]
+    ],
+    "lessons_intro": "Online-Einzelunterricht und Russisch-Nachhilfe bei einer Muttersprachlerin, Unterricht zu zweit und Russischkurse in Kleingruppen. Preise in Euro."
   },
   "pt": {
     "free_call": "Conversa inicial gratuita",
@@ -291,6 +297,7 @@
     "privacy_form": [
       "Formulário de pedido e e-mail",
       "O formulário de pedido envia seu nome, e-mail, nível, mensagem e, se você informar, seu telefone para um script na conta Google da Russ with Love (serviço prestado pela Google LLC). O script salva o pedido em uma planilha privada do Google e o encaminha para grammilla.academy@gmail.com. Esses dados, e os e-mails que você enviar diretamente, são usados só para responder e organizar as aulas, e guardados apenas pelo tempo necessário. O formulário não usa cookies nem rastreamento. Os links para redes sociais e para o Grammilla levam a serviços separados, com regras de privacidade próprias."
-    ]
+    ],
+    "lessons_intro": "Aulas particulares de russo online com uma professora nativa, aulas para duas pessoas e cursos em pequenos grupos. Preços em euros."
   }
 }

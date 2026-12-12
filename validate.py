@@ -35,8 +35,20 @@ for family in families:
             assert s.select_one(f'meta[property="{field}"]')['content'],(path,field)
         assert s.select_one('meta[name=google-site-verification]')['content']==build.GOOGLE_SITE_VERIFICATION
         assert s.select_one('meta[name="msvalidate.01"]')['content']==build.BING_SITE_VERIFICATION
-        assert not s.select('iframe,form,script[src],meta[http-equiv=refresh]'),path
-        for script in s.select('script'):
+        assert not s.select('iframe,meta[http-equiv=refresh]'),path
+        # Home pages: one request form posting to the school's Google Apps Script, and our own assets/site.js only.
+        forms=s.select('form')
+        if family is families[0]:
+            assert len(forms)==1 and forms[0]['id']=='request' and forms[0]['action']==build.FORM_ENDPOINT and forms[0]['method']=='post',path
+            assert forms[0]['action'].startswith('https://script.google.com/macros/s/') and 'FORM_ID' not in forms[0]['action'],(path,'form endpoint not set')
+            for field in ['name','email','phone','level','message','website','lang','page']:
+                assert forms[0].select_one(f'[name={field}]'),(path,field)
+            assert forms[0].select_one('[name=email]').has_attr('required') and not forms[0].select_one('[name=phone]').has_attr('required'),path
+            assert len(s.select('.rv'))==len(build.REVIEWS)==10,(path,'reviews')
+        else:
+            assert not forms,path
+        assert all(t['src'].split('?')[0].endswith('assets/site.js') for t in s.select('script[src]')),path
+        for script in s.select('script:not([src])'):
             assert script.get('type')=='application/ld+json',path
             data=json.loads(script.string)
             assert not any(key in script.string for key in ['aggregateRating','reviewRating']),path
@@ -45,7 +57,7 @@ for family in families:
                     assert item['author']['name']=='Liuba' and item['publisher']['name']=='Russ with Love'
                     assert item['mainEntityOfPage']==s.select_one('link[rel=canonical]')['href']
         if family is families[0]:
-            for value in ['€225','€270','€298','€140','€155','€30','€33','€160','€176','€370','€400','Europe/Rome','Azra','Carolina','Corinne','04015341201']:
+            for value in ['€225','€270','€298','€140','€155','€30','€33','€160','€176','€370','€400','€15','Europe/Rome','Azra','Carolina','Corinne','Federico','Ionella','Luca','04015341201']:
                 assert value in text or (value.startswith('€') and (value[1:]+' €' in text or value[1:]+'\u00a0€' in text)),(lang,value)
             # Compact home (2026-12-07): the page shows the essentials only; check that copy.
             d=build.DATA[lang]

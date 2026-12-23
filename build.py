@@ -56,7 +56,8 @@ def head(lang, privacy=False, guide=False):
 
 def footer(lang):
     d = DATA[lang]
-    return f'''<footer><div class="wrap footer-row"><span>© 2026 Russ with Love · Liuba</span><span>P.IVA 04015341201</span><a href="{LOCAL}{ROUTES[lang]}privacy.html">{e(d['privacyLabel'])}</a></div></footer></body></html>'''
+    analytics = f'<script src="{LOCAL}assets/analytics.js?v={hashlib.sha256((ROOT/"assets/analytics.js").read_bytes()).hexdigest()[:10]}" defer></script>'
+    return f'''<footer><div class="wrap footer-row"><span>© 2026 Russ with Love · Liuba</span><span>P.IVA 04015341201</span><a href="{LOCAL}{ROUTES[lang]}privacy.html">{e(d['privacyLabel'])}</a></div></footer>{analytics}</body></html>'''
 
 
 EXTRA = json.loads((ROOT/'content'/'home-extra.json').read_text(encoding='utf-8'))
@@ -187,7 +188,7 @@ def build(lang):
     path = ROOT / ROUTES[lang]
     path.mkdir(parents=True, exist_ok=True)
     (path/'index.html').write_text(page,encoding='utf-8')
-    privacy = head(lang,True)+f'<main class="wrap privacy" id="main"><p class="eyebrow">Russ with Love</p><h1>{e(d["privacyTitle"])}</h1><p>{e(d["privacyIntro"])}</p>'+''.join(f'<h2>{e(t)}</h2><p>{e(p)}</p>' for t,p in [d['privacySections'][0], x['privacy_form'], *d['privacySections'][2:]])+f'<p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p><a class="text-link" href="./">{e(d["back"])}</a></main>'+footer(lang)
+    privacy = head(lang,True)+f'<main class="wrap privacy" id="main"><p class="eyebrow">Russ with Love</p><h1>{e(d["privacyTitle"])}</h1><p>{e(d["privacyIntro"])}</p>'+''.join(f'<h2>{e(t)}</h2><p>{e(p)}</p>' for t,p in [x['privacy_browsing'], x['privacy_form'], *d['privacySections'][2:]])+f'<p><a href="#" data-analytics-reset>{e(x["analytics_reset"])}</a></p><p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p><a class="text-link" href="./">{e(d["back"])}</a></main>'+footer(lang)
     (path/'privacy.html').write_text(privacy,encoding='utf-8')
 
 if __name__ == '__main__':
@@ -195,8 +196,8 @@ if __name__ == '__main__':
         build(language)
     from build_guides import build_guides
     build_guides()
-    # lastmod per page: home and privacy pages last changed 2026-12-12 (request form, reviews); guide articles unchanged since 2026-12-06
-    dated = [(BASE + r + p, '2026-12-12') for r in ROUTES.values() for p in ['', 'privacy.html']] + [(BASE + r, '2026-12-06') for r in GUIDE_ROUTES.values()]
+    # lastmod per page: home pages 2026-12-12 (request form, reviews); privacy 2026-12-23 (GA4 with consent); guide articles 2026-12-06
+    dated = [(BASE + r, '2026-12-12') for r in ROUTES.values()] + [(BASE + r + 'privacy.html', '2026-12-23') for r in ROUTES.values()] + [(BASE + r, '2026-12-06') for r in GUIDE_ROUTES.values()]
     urls = [u for u, _ in dated]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in dated)+'</urlset>\n'
     (ROOT/'sitemap.xml').write_text(sitemap,encoding='utf-8')

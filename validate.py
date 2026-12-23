@@ -47,7 +47,8 @@ for family in families:
             assert len(s.select('.rv'))==len(build.REVIEWS)==10,(path,'reviews')
         else:
             assert not forms,path
-        assert all(t['src'].split('?')[0].endswith('assets/site.js') for t in s.select('script[src]')),path
+        assert all(t['src'].split('?')[0].endswith(('assets/site.js','assets/analytics.js')) for t in s.select('script[src]')),path
+        assert len(s.select('script[src*="assets/analytics.js"]'))==1,(path,'analytics.js missing')
         for script in s.select('script:not([src])'):
             assert script.get('type')=='application/ld+json',path
             data=json.loads(script.string)

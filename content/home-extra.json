@@ -40,7 +40,12 @@
       "Request form and email",
       "The request form sends your name, email address, level, message and, if you add it, your phone number to a script in the Russ with Love Google account (Google LLC provides this service). The script saves the request in a private Google spreadsheet and forwards it to grammilla.academy@gmail.com. This information, and any email you send directly, is used only to reply to you and arrange lessons, and is kept only as long as needed for that. The form uses no cookies or tracking. External social media and Grammilla links take you to separate services with their own privacy practices."
     ],
-    "lessons_intro": "Private online lessons with a native Russian tutor, lessons for two and small-group courses. All prices in euros."
+    "lessons_intro": "Private online lessons with a native Russian tutor, lessons for two and small-group courses. All prices in euros.",
+    "privacy_browsing": [
+      "Browsing and analytics",
+      "GitHub Pages hosts the site and receives technical connection data, including your IP address, when you visit. The site uses no advertising trackers, embedded social media or third-party fonts. Google Analytics (a service of Google LLC) runs only if you click “Accept” in the banner: it then sets analytics cookies and counts visits, the pages you open and how you arrived, without your name or email address. If you click “Decline”, nothing is loaded. Your choice is saved in your browser’s local storage so the banner does not appear again."
+    ],
+    "analytics_reset": "Change my analytics choice"
   },
   "it": {
     "free_call": "Chiamata conoscitiva gratuita",
@@ -83,7 +88,12 @@
       "Modulo di richiesta ed email",
       "Il modulo di richiesta invia nome, indirizzo email, livello, messaggio e, se lo indichi, il numero di telefono a uno script nell’account Google di Russ with Love (servizio fornito da Google LLC). Lo script salva la richiesta in un foglio Google privato e la inoltra a grammilla.academy@gmail.com. Questi dati, e le email che invii direttamente, servono solo per risponderti e organizzare le lezioni e sono conservati solo per il tempo necessario. Il modulo non usa cookie né tracciamento. I link ai social e a Grammilla portano a servizi separati con proprie regole sulla privacy."
     ],
-    "lessons_intro": "Lezioni private online con un’insegnante madrelingua russa, lezioni in coppia e corsi di russo in mini-gruppo. Prezzi in euro."
+    "lessons_intro": "Lezioni private online con un’insegnante madrelingua russa, lezioni in coppia e corsi di russo in mini-gruppo. Prezzi in euro.",
+    "privacy_browsing": [
+      "Navigazione e statistiche",
+      "GitHub Pages ospita il sito e riceve dati tecnici di connessione, incluso il tuo indirizzo IP, quando lo visiti. Il sito non usa tracker pubblicitari, contenuti social incorporati o font di terze parti. Google Analytics (servizio di Google LLC) si attiva solo se clicchi “Accetto” nel banner: in quel caso imposta cookie analitici e conta le visite, le pagine aperte e la provenienza, senza il tuo nome o indirizzo email. Se clicchi “Rifiuto”, non viene caricato nulla. La tua scelta resta salvata nella memoria locale del browser, così il banner non ricompare."
+    ],
+    "analytics_reset": "Modifica la mia scelta sulle statistiche"
   },
   "ru": {
     "free_call": "Бесплатный вводный звонок",
@@ -126,7 +136,12 @@
       "Форма заявки и email",
       "Форма заявки передаёт ваше имя, email, уровень, сообщение и, если вы его укажете, номер телефона скрипту в Google-аккаунте Russ with Love (сервис предоставляет Google LLC). Скрипт сохраняет заявку в закрытой Google-таблице и пересылает её на grammilla.academy@gmail.com. Эти данные, а также письма, которые вы отправляете напрямую, используются только для ответа вам и организации занятий и хранятся только столько, сколько для этого нужно. Форма не использует cookie и отслеживание. Ссылки на соцсети и Grammilla ведут на отдельные сервисы со своими правилами конфиденциальности."
     ],
-    "lessons_intro": "Индивидуальные онлайн-уроки с репетитором — носителем языка, занятия вдвоём и курсы русского в мини-группах. Цены в евро."
+    "lessons_intro": "Индивидуальные онлайн-уроки с репетитором — носителем языка, занятия вдвоём и курсы русского в мини-группах. Цены в евро.",
+    "privacy_browsing": [
+      "Просмотр сайта и статистика",
+      "Сайт размещён на GitHub Pages; при посещении хостинг получает технические данные соединения, включая ваш IP-адрес. Сайт не использует рекламные трекеры, встроенные соцсети и сторонние шрифты. Google Analytics (сервис Google LLC) включается, только если вы нажмёте «Разрешить» в баннере: тогда он устанавливает аналитические cookie и считает посещения, открытые страницы и откуда вы пришли — без вашего имени и email. Если нажать «Отклонить», ничего не загружается. Ваш выбор сохраняется в локальном хранилище браузера, чтобы баннер не появлялся снова."
+    ],
+    "analytics_reset": "Изменить выбор по статистике"
   },
   "fr": {
     "free_call": "Premier appel gratuit",
@@ -169,7 +184,12 @@
       "Formulaire de demande et e-mail",
       "Le formulaire de demande envoie votre nom, votre adresse e-mail, votre niveau, votre message et, si vous l’indiquez, votre numéro de téléphone à un script du compte Google de Russ with Love (service fourni par Google LLC). Le script enregistre la demande dans une feuille de calcul Google privée et la transmet à grammilla.academy@gmail.com. Ces données, ainsi que les e-mails que vous envoyez directement, servent uniquement à vous répondre et à organiser les cours, et ne sont conservées que le temps nécessaire. Le formulaire n’utilise ni cookies ni suivi. Les liens vers les réseaux sociaux et Grammilla mènent à des services distincts, avec leurs propres règles de confidentialité."
     ],
-    "lessons_intro": "Cours particuliers de russe en ligne avec une professeure native, cours à deux et cours en petits groupes. Prix en euros."
+    "lessons_intro": "Cours particuliers de russe en ligne avec une professeure native, cours à deux et cours en petits groupes. Prix en euros.",
+    "privacy_browsing": [
+      "Navigation et statistiques",
+      "GitHub Pages héberge le site et reçoit des données techniques de connexion, dont votre adresse IP, lors de votre visite. Le site n’utilise ni traceur publicitaire, ni contenu de réseau social intégré, ni police tierce. Google Analytics (service de Google LLC) ne fonctionne que si vous cliquez sur « Accepter » dans le bandeau : il dépose alors des cookies d’analyse et compte les visites, les pages consultées et la provenance, sans votre nom ni votre adresse e-mail. Si vous cliquez sur « Refuser », rien n’est chargé. Votre choix est enregistré dans le stockage local du navigateur afin que le bandeau ne réapparaisse pas."
+    ],
+    "analytics_reset": "Modifier mon choix concernant les statistiques"
   },
   "es": {
     "free_call": "Llamada de presentación gratuita",
@@ -212,7 +232,12 @@
       "Formulario de solicitud y email",
       "El formulario de solicitud envía tu nombre, email, nivel, mensaje y, si lo indicas, tu teléfono a un script en la cuenta de Google de Russ with Love (servicio prestado por Google LLC). El script guarda la solicitud en una hoja de cálculo privada de Google y la reenvía a grammilla.academy@gmail.com. Estos datos, y los emails que envíes directamente, se usan solo para responderte y organizar las clases, y se conservan solo el tiempo necesario. El formulario no usa cookies ni seguimiento. Los enlaces a redes sociales y a Grammilla llevan a servicios independientes con sus propias políticas de privacidad."
     ],
-    "lessons_intro": "Clases particulares de ruso online con una profesora nativa, clases para dos y cursos en grupos reducidos. Precios en euros."
+    "lessons_intro": "Clases particulares de ruso online con una profesora nativa, clases para dos y cursos en grupos reducidos. Precios en euros.",
+    "privacy_browsing": [
+      "Navegación y estadísticas",
+      "GitHub Pages aloja el sitio y recibe datos técnicos de conexión, incluida tu dirección IP, cuando lo visitas. El sitio no usa rastreadores publicitarios, redes sociales incrustadas ni fuentes de terceros. Google Analytics (servicio de Google LLC) solo funciona si haces clic en «Aceptar» en el aviso: entonces instala cookies analíticas y cuenta las visitas, las páginas que abres y de dónde llegas, sin tu nombre ni tu correo electrónico. Si haces clic en «Rechazar», no se carga nada. Tu elección se guarda en el almacenamiento local del navegador para que el aviso no vuelva a aparecer."
+    ],
+    "analytics_reset": "Cambiar mi elección sobre las estadísticas"
   },
   "de": {
     "free_call": "Kostenloses Kennenlerngespräch",
@@ -255,7 +280,12 @@
       "Anfrageformular und E-Mail",
       "Das Anfrageformular sendet Ihren Namen, Ihre E-Mail-Adresse, Ihr Niveau, Ihre Nachricht und, falls angegeben, Ihre Telefonnummer an ein Skript im Google-Konto von Russ with Love (Dienst von Google LLC). Das Skript speichert die Anfrage in einer privaten Google-Tabelle und leitet sie an grammilla.academy@gmail.com weiter. Diese Daten und E-Mails, die Sie direkt senden, werden nur verwendet, um Ihnen zu antworten und Unterricht zu vereinbaren, und nur so lange aufbewahrt, wie dafür nötig. Das Formular verwendet keine Cookies und kein Tracking. Links zu sozialen Netzwerken und zu Grammilla führen zu eigenständigen Diensten mit eigenen Datenschutzregeln."
     ],
-    "lessons_intro": "Online-Einzelunterricht und Russisch-Nachhilfe bei einer Muttersprachlerin, Unterricht zu zweit und Russischkurse in Kleingruppen. Preise in Euro."
+    "lessons_intro": "Online-Einzelunterricht und Russisch-Nachhilfe bei einer Muttersprachlerin, Unterricht zu zweit und Russischkurse in Kleingruppen. Preise in Euro.",
+    "privacy_browsing": [
+      "Besuch der Website und Statistik",
+      "GitHub Pages hostet die Website und empfängt beim Besuch technische Verbindungsdaten einschließlich deiner IP-Adresse. Die Website nutzt keine Werbetracker, eingebetteten sozialen Medien oder externen Schriftarten. Google Analytics (ein Dienst von Google LLC) läuft nur, wenn du im Hinweis auf „Akzeptieren“ klickst: Dann setzt es Analyse-Cookies und zählt Besuche, die aufgerufenen Seiten und woher du kommst – ohne deinen Namen oder deine E-Mail-Adresse. Wenn du auf „Ablehnen“ klickst, wird nichts geladen. Deine Auswahl wird im lokalen Speicher deines Browsers gespeichert, damit der Hinweis nicht erneut erscheint."
+    ],
+    "analytics_reset": "Meine Auswahl zur Statistik ändern"
   },
   "pt": {
     "free_call": "Conversa inicial gratuita",
@@ -298,6 +328,11 @@
       "Formulário de pedido e e-mail",
       "O formulário de pedido envia seu nome, e-mail, nível, mensagem e, se você informar, seu telefone para um script na conta Google da Russ with Love (serviço prestado pela Google LLC). O script salva o pedido em uma planilha privada do Google e o encaminha para grammilla.academy@gmail.com. Esses dados, e os e-mails que você enviar diretamente, são usados só para responder e organizar as aulas, e guardados apenas pelo tempo necessário. O formulário não usa cookies nem rastreamento. Os links para redes sociais e para o Grammilla levam a serviços separados, com regras de privacidade próprias."
     ],
-    "lessons_intro": "Aulas particulares de russo online com uma professora nativa, aulas para duas pessoas e cursos em pequenos grupos. Preços em euros."
+    "lessons_intro": "Aulas particulares de russo online com uma professora nativa, aulas para duas pessoas e cursos em pequenos grupos. Preços em euros.",
+    "privacy_browsing": [
+      "Navegação e estatísticas",
+      "O GitHub Pages hospeda o site e recebe dados técnicos de conexão, incluindo seu endereço IP, quando você o visita. O site não usa rastreadores de publicidade, redes sociais incorporadas ou fontes de terceiros. O Google Analytics (serviço da Google LLC) só funciona se você clicar em “Aceitar” no aviso: nesse caso, ele define cookies de análise e conta as visitas, as páginas abertas e de onde você veio, sem seu nome ou e-mail. Se você clicar em “Recusar”, nada é carregado. Sua escolha fica salva no armazenamento local do navegador para que o aviso não apareça de novo."
+    ],
+    "analytics_reset": "Alterar minha escolha sobre estatísticas"
   }
 }

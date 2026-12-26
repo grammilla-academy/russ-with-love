@@ -196,8 +196,8 @@ if __name__ == '__main__':
         build(language)
     from build_guides import build_guides
     build_guides()
-    # lastmod per page: home pages 2026-12-12 (request form, reviews); privacy 2026-12-23 (GA4 with consent); guide articles 2026-12-06
-    dated = [(BASE + r, '2026-12-12') for r in ROUTES.values()] + [(BASE + r + 'privacy.html', '2026-12-23') for r in ROUTES.values()] + [(BASE + r, '2026-12-06') for r in GUIDE_ROUTES.values()]
+    # lastmod per page: home pages 2026-12-12 (request form, reviews); privacy 2026-12-23 (GA4 with consent); guide articles 2026-12-26 (new titles)
+    dated = [(BASE + r, '2026-12-12') for r in ROUTES.values()] + [(BASE + r + 'privacy.html', '2026-12-23') for r in ROUTES.values()] + [(BASE + r, '2026-12-26') for r in GUIDE_ROUTES.values()]
     urls = [u for u, _ in dated]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in dated)+'</urlset>\n'
     (ROOT/'sitemap.xml').write_text(sitemap,encoding='utf-8')
